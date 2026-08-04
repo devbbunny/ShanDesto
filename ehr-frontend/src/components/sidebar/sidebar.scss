@@ -1,0 +1,14 @@
+.sidebar {
+    width: 70px;
+    transition: width 0.3s ease;
+    overflow: hidden;
+    white-space: nowrap;
+    background: #f8fafc;
+    border-right: 1px solid #e2e8f0;
+  }
+  
+  .sidebar:hover {
+    width: 140px;
+  }
+  
+  
